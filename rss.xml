@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
   <title>릭의 공부 노트</title>
-  <link>https://rick-study-note.pages.dev/</link>
+  <link>https://study-note-esl.pages.dev/</link>
   <description>국민내일배움카드 국비지원 한도와 자부담률, 훈련장려금 조건부터 국가기술자격·어학시험 일정과 준비 순서까지. 공식 안내를 직접 확인해 정리한 공부 기록입니다.</description>
   <language>ko</language>
-  <atom:link href="https://rick-study-note.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="https://study-note-esl.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
   <lastBuildDate>Wed, 16 Dec 2026 07:30:00 +0900</lastBuildDate>
   <item>
     <title>국민내일배움카드 자부담 2026 — 자격증 15%, 어학 50%로 갈리는 이유</title>
-    <link>https://rick-study-note.pages.dev/posts/naeilbaeumcard-self-payment-2026/</link>
-    <guid isPermaLink="true">https://rick-study-note.pages.dev/posts/naeilbaeumcard-self-payment-2026/</guid>
+    <link>https://study-note-esl.pages.dev/posts/naeilbaeumcard-self-payment-2026/</link>
+    <guid isPermaLink="true">https://study-note-esl.pages.dev/posts/naeilbaeumcard-self-payment-2026/</guid>
     <pubDate>Wed, 16 Dec 2026 07:30:00 +0900</pubDate>
     <category>국비지원</category>
     <description>국민내일배움카드로 자격증 과정을 들으면 훈련비의 15~25%만 내는 경우가 많지만, 같은 카드로 어학원을 다니면 절반을 냅니다. 2026년부터 특화훈련에 생긴 자기부담금 구간과 훈련장려금이 나오지 않는 경우까지, 운영규정 별표를 보고 계산한 값으로 정리했습니다.</description>
@@ -22,7 +22,7 @@
 <p>표에 붙은 조건이 두 개 더 있다. 훈련 공급이 많은 상위 직종은 위 비율에서 <strong>10%포인트 안에서 더 깎일 수 있고</strong>, 반대로 수료생 10명 이상·기관 취업률 60% 이상·전국 평균보다 5%포인트 높은 기관의 과정은 한 칸 위 구간을 적용받는다. 그래서 이 표는 구조를 보는 용도고, 실제 청구액은 고용24 과정 상세 화면에 적힌 자부담금이 기준이다.</p>
 <p>예를 들어 훈련비 393,600원인 전산회계 1급 과정(60시간)이 50~60% 구간에 속하면 자부담은 35%인 <strong>13만 7,760원</strong>이다. 같은 금액의 과정이 70% 이상 구간이면 5만 9,040원으로 떨어진다. 8만 원 가까운 차이가 학원이 아니라 직종에서 갈린다.</p>
 <figure class="post-figure">
-  <img src="https://rick-study-note.pages.dev/assets/images/naeilbaeumcard-tuition-self-payment-split.webp" alt="동전 더미, 훈련비를 결제하는 카드, 계산기와 영수증을 화살표로 이어 훈련비 분담 구조를 표현한 네이비 계열 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <img src="https://study-note-esl.pages.dev/assets/images/naeilbaeumcard-tuition-self-payment-split.webp" alt="동전 더미, 훈련비를 결제하는 카드, 계산기와 영수증을 화살표로 이어 훈련비 분담 구조를 표현한 네이비 계열 일러스트" width="1600" height="900" loading="lazy" decoding="async">
   <figcaption>훈련비 전액이 지원되는 게 아니다. 카드로 수강료를 결제할 때 자부담분이 함께 빠져나간다.</figcaption>
 </figure>
 <h2 id="어학은-50-고정이고-훈련장려금도-나오지-않는다">어학은 50% 고정이고, 훈련장려금도 나오지 않는다</h2>
@@ -35,7 +35,7 @@
 <p>이 자부담은 계좌 유효기간 중 그 유형을 처음 들을 때 한 번만 적용된다. 두 번째부터는 일반 지원율로 돌아가 부담이 오히려 커질 수 있다. 계좌에서 차감되는 금액도 실제 지원액과 다르다. 국가기간·전략산업직종은 200만 원, KDT는 300만 원, KDT 단기과정은 150만 원이 잔액에서 빠진 것으로 계산된다. 300만 원 한도에서 KDT를 한 번 들으면 잔액이 사실상 남지 않는다는 뜻이다.</p>
 <p>국민취업지원제도 Ⅰ유형이나 저소득층·장애인·한부모 같은 특정 계층은 이 자부담이 면제된다. 해당 여부는 신청 전에 고용24 제도안내와 운영규정 별표로 직접 확인해야 한다.</p>
 <figure class="post-figure">
-  <img src="https://rick-study-note.pages.dev/assets/images/language-training-140-hours-calendar.webp" alt="헤드폰과 펼친 학습 노트, 형광펜, 날짜에 동그라미를 친 탁상 달력을 그린 네이비·라벤더 계열 일러스트" width="1600" height="900" loading="lazy" decoding="async">
+  <img src="https://study-note-esl.pages.dev/assets/images/language-training-140-hours-calendar.webp" alt="헤드폰과 펼친 학습 노트, 형광펜, 날짜에 동그라미를 친 탁상 달력을 그린 네이비·라벤더 계열 일러스트" width="1600" height="900" loading="lazy" decoding="async">
   <figcaption>140시간과 출석률 80%는 장려금의 최소 조건이다. 어학 과정은 이 조건을 채워도 지급 대상에서 빠진다.</figcaption>
 </figure>
 <h2 id="훈련장려금은-140시간과-출석률에서-갈린다">훈련장려금은 140시간과 출석률에서 갈린다</h2>

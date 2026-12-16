@@ -4,9 +4,9 @@
 
 - 작성자: 릭 (RICK)
 - 문의: gunship0903@gmail.com
-- 기본 주소: `https://rick-study-note.pages.dev`
+- 기본 주소: `https://study-note-esl.pages.dev`
 
-> `study-note.pages.dev`는 2026-12-16 확인 시 **다른 Cloudflare 계정의 사이트(중국어 「科学笔记」)가 이미 서빙 중**이라 이 저장소의 주소로 쓸 수 없습니다. 그래서 `content/site.json`의 `base_url`을 `https://rick-study-note.pages.dev`로 두었습니다. Cloudflare Pages 프로젝트 이름을 `rick-study-note`로 만들면 주소가 그대로 맞고, 다른 이름이 나오면 `base_url` 한 줄만 고치고 다시 빌드해 push하면 됩니다.
+> `study-note.pages.dev`는 2026-12-16 확인 시 다른 Cloudflare 계정의 사이트가 서빙 중이라 쓸 수 없습니다. Cloudflare Pages 프로젝트 `study-note-esl`로 배포하며, 프로젝트 이름이 바뀌면 `content/site.json`의 `base_url` 한 줄만 고치고 다시 빌드해 push하면 됩니다.
 
 ## 구조
 
@@ -64,6 +64,6 @@ Cloudflare Pages에서 이 저장소(`gunship93/study-note`)를 연결하고 아
 - Framework preset: **None**
 - Build command: **비움**
 - Build output directory: **/**
-- 프로젝트 이름: **rick-study-note** (주소가 `base_url`과 같아짐)
+- 프로젝트 이름: **study-note-esl** (주소 `https://study-note-esl.pages.dev`가 `base_url`과 같아짐)
 
 이후 `main`에 push하면 자동으로 다시 배포됩니다.

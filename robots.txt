@@ -10,4 +10,4 @@ Allow: /
 User-agent: Daum
 Allow: /
 
-Sitemap: https://rick-study-note.pages.dev/sitemap.xml
+Sitemap: https://study-note-esl.pages.dev/sitemap.xml
