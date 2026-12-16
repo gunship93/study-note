@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="릭의 공부 노트">
+  <rect width="64" height="64" rx="15" fill="#1b2559"/>
+  <path d="M32 25.5c-3.6-3.2-8.4-4.4-14-4.4v21c5.6 0 10.4 1.2 14 4.4z" fill="#eef1fb"/>
+  <path d="M32 25.5c3.6-3.2 8.4-4.4 14-4.4v21c-5.6 0-10.4 1.2-14 4.4z" fill="#c3cbf7"/>
+  <rect x="30.6" y="24" width="2.8" height="24" rx="1.4" fill="#8f9bf0"/>
+  <circle cx="49.5" cy="16.5" r="5" fill="#4453c8"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "title": "릭의 공부 노트",
+  "tagline": "어학·자격증·국비지원, 수험생과 직장인이 실제로 확인하는 기준",
+  "description": "국민내일배움카드 국비지원 한도와 자부담률, 훈련장려금 조건부터 국가기술자격·어학시험 일정과 준비 순서까지. 공식 안내를 직접 확인해 정리한 공부 기록입니다.",
+  "author": "릭",
+  "github": "gunship93",
+  "email": "gunship0903@gmail.com",
+  "base_url": "https://rick-study-note.pages.dev",
+  "base_url_note": "study-note.pages.dev 는 2026-12-16 확인 시 다른 Cloudflare 계정의 사이트(중국어 '科学笔记')가 서빙 중이라 이 저장소 주소로 쓸 수 없다. Cloudflare Pages 프로젝트 이름을 rick-study-note 로 만들면 이 주소가 되고, 다른 이름이 나오면 이 값만 고친 뒤 python3 scripts/build.py 로 다시 빌드해 push 한다.",
+  "lang": "ko",
+  "adsense_client": "",
+  "logo": "assets/images/logo.png",
+  "google_site_verification": "",
+  "naver_site_verification": "",
+  "category_slugs": {
+    "국비지원": "gov-support",
+    "자격증": "certificate",
+    "어학": "language",
+    "공부법": "study-method"
+  }
+}
