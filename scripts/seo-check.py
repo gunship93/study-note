@@ -13,9 +13,12 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# 검색엔진 소유권 확인 파일(루트의 google*.html)은 지정된 한 줄만 담은 파일이라
+# 사이트 페이지가 아니다. SEO 점검 대상에서 뺀다.
 PAGES = sorted(
     p for p in ROOT.rglob("*.html")
     if ".git" not in p.parts and "404.html" not in p.name
+    and not (p.parent == ROOT and p.name.startswith("google"))
 ) + [ROOT / "404.html"]
 
 # 실명과 다른 블로그 주소는 결과물에 남으면 안 된다. 소스에 그대로 적지 않으려고
