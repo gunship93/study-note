@@ -615,6 +615,12 @@ def render_index(site: dict, posts: list[dict]) -> None:
                         + '<h2 class="rows-head">지난 글</h2>\n<ol class="row-list">\n'
                         + "\n".join(post_row(p) for p in rest) + "\n</ol>\n</section>")
         else:
+            hero = f"""<section class="hero">
+  <p class="hero-kicker">{e(site['tagline'])}</p>
+  <h1 class="hero-title">{e(site['title'])} · {idx}페이지</h1>
+  <p class="hero-desc">지난 글 목록입니다.</p>
+  {category_chips(site, posts)}
+</section>"""
             rows = ('<section class="rows" aria-label="글 목록">\n'
                     + '<h2 class="rows-head">글 목록</h2>\n<ol class="row-list">\n'
                     + "\n".join(post_row(p) for p in chunk) + "\n</ol>\n</section>")
@@ -628,22 +634,29 @@ def render_index(site: dict, posts: list[dict]) -> None:
         if prev_link or next_link:
             pager = f'<nav class="pager" aria-label="글 목록 페이지">{prev_link}{next_link}</nav>'
 
-        ld = ""
-        if idx == 1:
-            ld = jsonld({"@context": "https://schema.org", "@graph": [
-                website_node(site),
-                person_node(site),
-                {
-                    "@type": "Blog",
-                    "@id": f"{site['base_url']}/#blog",
-                    "name": site["title"],
-                    "url": f"{site['base_url']}/",
-                    "description": site["description"],
-                    "inLanguage": site["lang"],
-                    "isPartOf": {"@id": f"{site['base_url']}/#website"},
-                    "publisher": {"@id": f"{site['base_url']}/#person"},
-                },
-            ]})
+        graph = [
+            website_node(site),
+            person_node(site),
+            {
+                "@type": "Blog",
+                "@id": f"{site['base_url']}/#blog",
+                "name": site["title"],
+                "url": f"{site['base_url']}/",
+                "description": site["description"],
+                "inLanguage": site["lang"],
+                "isPartOf": {"@id": f"{site['base_url']}/#website"},
+                "publisher": {"@id": f"{site['base_url']}/#person"},
+            },
+        ]
+        if idx > 1:
+            graph.append({
+                "@type": "CollectionPage",
+                "@id": f"{site['base_url']}{canonical}#page",
+                "url": f"{site['base_url']}{canonical}",
+                "name": page_title,
+                "isPartOf": {"@id": f"{site['base_url']}/#blog"},
+            })
+        ld = jsonld({"@context": "https://schema.org", "@graph": graph})
 
         page = (
             head(site, title=page_title, description=site["description"],
