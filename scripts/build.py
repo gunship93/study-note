@@ -222,13 +222,15 @@ def inline(text: str) -> str:
 
     text = re.sub(r"`([^`]+)`", lambda m: keep(f"<code>{e(m.group(1))}</code>"), text)
     text = e(text)
+    # text 는 위에서 이미 e() 로 이스케이프된 상태다. URL·alt·title 을 다시 e() 로 감싸면
+    # '&' 가 '&amp;amp;' 처럼 이중 이스케이프되므로 그대로 사용한다.
     text = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)(?:\s+\"([^\"]*)\")?\)",
-                  lambda m: keep(f'<img src="{e(m.group(2))}" alt="{e(m.group(1))}"'
-                                 + (f' title="{e(m.group(3))}"' if m.group(3) else "")
+                  lambda m: keep(f'<img src="{m.group(2)}" alt="{m.group(1)}"'
+                                 + (f' title="{m.group(3)}"' if m.group(3) else "")
                                  + ' loading="lazy" decoding="async">'), text)
     text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)(?:\s+\"([^\"]*)\")?\)",
-                  lambda m: keep(f'<a href="{e(m.group(2))}"'
-                                 + (f' title="{e(m.group(3))}"' if m.group(3) else "")
+                  lambda m: keep(f'<a href="{m.group(2)}"'
+                                 + (f' title="{m.group(3)}"' if m.group(3) else "")
                                  + f'>{m.group(1)}</a>'), text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", text)
